@@ -1,25 +1,21 @@
 # About me:
 
-⚡ Electrical and electronic engineer, currently attending a postgraduate course in software engineering.
+⚡ Electrical and Electronics Engineer with a postgraduate specialization in Software Engineering.
 
 💻 Knowledge of C, Python and Javascript programming languages.
 
-🛠️ Experience with solar power systems, technical support and hardware prototyping using Arduino.
+🛠️ Experience with hardware prototyping using Arduino and Microsoft Power Platform.
 
 📚 Learning and applying projects about data science, computer vision and full Stack development.
 
 
 # Languages and Technologies:
-<!-- ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Yuri-Vlasqz&size_weight=0.5&count_weight=0.5&hide=Jupyter+Notebook&layout=donut&theme=transparent) -->
-<p align="start">
-    <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yuri-Vlasqz&size_weight=0.5&count_weight=0.5&hide=Jupyter+Notebook&layout=donut&theme=transparent" />
-  </a>
-</p>
+
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=Yuri-Vlasqz&size_weight=0.5&count_weight=0.5&hide=Jupyter+Notebook&layout=donut&theme=transparent)](https://github.com/stats-organization/github-stats-extended)
 
 <p align="start">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,docker,flask,sqlite,nodejs,express,opencv,sklearn,figma,arduino" />
+    <img src="https://skillicons.dev/icons?i=git,docker,flask,sqlite,nodejs,express,opencv,sklearn,figma,arduino,matlab" />
   </a>
 </p>
 

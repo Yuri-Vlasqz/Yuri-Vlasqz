@@ -4,7 +4,7 @@
 
 💻 Knowledge of C, Python and Javascript programming languages.
 
-🛠️ Experience with hardware prototyping using Arduino and Microsoft Power Platform.
+🛠️ Experience with Microsoft Power Platform and hardware prototyping using Arduino.
 
 📚 Learning and applying projects about data science, computer vision and full Stack development.
 
